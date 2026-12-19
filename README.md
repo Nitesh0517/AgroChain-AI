@@ -8,6 +8,19 @@ It unites **market intelligence**, **machine-learning price forecasting**, **vis
 
 ---
 
+## Live Deployment
+
+| Service | URL |
+| :--- | :--- |
+| **Live Web App (Vercel)** | https://agrochain-ai-ip8q.vercel.app |
+| **Backend API (Render)** | https://agrochain-ai.onrender.com |
+| **Interactive API Docs (Swagger)** | https://agrochain-ai.onrender.com/docs |
+| **GitHub Repository** | https://github.com/Nitesh0517/AgroChain-AI |
+
+> *Note: The backend runs on Render's free tier, so the first request after inactivity may take 30–60 seconds to wake up.*
+
+---
+
 ## Key Differentiator: The Farm-to-Market Intelligence Engine
 
 Rather than isolating AI tools into disconnected tabs, AgroChain AI combines them into a single net-realization recommendation:
