@@ -37,7 +37,7 @@ class Settings(BaseSettings):
     ENABLE_LIVE_WEATHER: bool = True
 
     GEMINI_API_KEY: str = ""
-    GEMINI_MODEL: str = "gemini-2.5-flash"
+    GEMINI_MODEL: str = "gemini-3.5-flash-lite"
     ASSISTANT_RATE_LIMIT_PER_MIN: int = 20
 
     QUALITY_MODEL_PATH: str = ""
@@ -47,7 +47,7 @@ class Settings(BaseSettings):
 
     @property
     def cors_origins_list(self) -> List[str]:
-        return [o.strip() for o in self.CORS_ORIGINS.split(",") if o.strip()]
+        return [o.strip().rstrip("/") for o in self.CORS_ORIGINS.split(",") if o.strip()]
 
     @property
     def max_upload_bytes(self) -> int:
